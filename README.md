@@ -2,10 +2,8 @@
 # Assignment 2 – Playlist
 
 ## 1. What the Program Does
-This project implements the core functionality of a simple music application using Java and Object-Oriented Programming principles.
-The program contains three main classes: Artist, Song and Playlist. Artist stores information about a music artist, Song stores song information and tracks plays and likes, and Playlist manages an ordered collection of songs using arrays.
-
-The same Song object can belong to multiple playlists. The project demonstrates encapsulation, object relationships, data validation, and array operations.
+This project implements the core functionality of a simple music application using Java.
+The program contains three main classes: Artist, Song and Playlist. Artist stores information about a music artist, Song stores song information also tracks plays and likes, Playlist manages an ordered collection of songs using arrays. The same Song object can belong to multiple playlists. The project demonstrates encapsulation, object relationships, data validation and array operations.
 
 ### Class Diagram
 
@@ -58,8 +56,7 @@ A song can be created without belonging to any playlist. It can also belong to m
 
 ### One Bug and How I Fixed It
 
-One problem I encountered was maintaining the correct order of songs after removing an element from the playlist.
-I fixed this by shifting all following elements one position to the left and setting the last occupied position to null.
+At first,when i write likeRate() returned 0.0 because i write like this "likes / plays" its integer division. I fixed it by casting to (double) likes / plays.
 
 ## 4. AI Use
 AI tool: ChatGPT.
