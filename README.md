@@ -9,7 +9,7 @@ The same Song object can belong to multiple playlists. The project demonstrates 
 
 ### Class Diagram
 
-![UML Class Diagram](docs/classes.png)
+![UML Class Diagram](docs/screenshots/OOP2.png)
 
 ## 2. How to Compile and Run
 
