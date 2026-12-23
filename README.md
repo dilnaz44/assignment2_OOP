@@ -28,7 +28,7 @@ java -cp out Main
 Run the tests:
 
 ```bash
-java -cp out LabTests
+java -cp out LabTest
 ```
 
 ### Screenshots
