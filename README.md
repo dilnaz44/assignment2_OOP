@@ -37,10 +37,11 @@ java -cp out LabTests
 
 **Main program output**
 
-![Main output] (docs/screenshots/main.png)
+![Main output](docs/screenshots/main.png)
+
 **LabTests output**
 
-![LabTests output] (docs/screenshots/LabTest.png)
+![LabTests output](docs/screenshots/LabTest.png)
 
 ## 3. Object Relationships and Encapsulation
 
